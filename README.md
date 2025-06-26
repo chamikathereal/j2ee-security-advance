@@ -4,6 +4,13 @@
 
 **J2EE-Security-Advance** is a comprehensive Java EE project that demonstrates advanced security features for enterprise applications. Leveraging Jakarta EE Security API, this project implements custom authentication mechanisms, identity stores, and robust role-based access control at both the servlet and EJB layers. It is ideal for learning modern, production-ready security practices in Java EE, including both declarative and programmatic security, session management, and secure resource protection.
 
+---
+
+## 📽️ Demo Video
+[![J2EE-Security-Advance Project Demo](https://github.com/chamikathereal/J2EE-Security-Advance/blob/main/J2EE-Security-Advance.png)](https://youtu.be/wGhZA0BA-QQ)
+
+---
+
 ## 🗂️ Project Structure
 
 ```
